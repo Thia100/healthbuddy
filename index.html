@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Fathia Diekola Gbolahan" />
+    <meta name="description" content="" />
+
+    <link rel="stylesheet" href="styles/css-reset.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <script defer src="scripts/main.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <title>Health Buddy | thia_wip</title>
+  </head>
+  <body>
+    <main>
+      <section class="intro-screen" id="intro-screen">
+        <div class="slide">Welcome to <span>Health Buddy</span></div>
+        <div class="slide">Easy Scheduling, Friendly Reminders</div>
+        <div class="slide">
+          Take the first step toward a healthier you &#129781;
+        </div>
+        <button id="get-started-btn" class="get-started-btn">
+          Get Started
+        </button>
+      </section>
+
+      <section class="main-app mycontainer" id="main-app">
+        <section class="header">
+          <h1>Health Buddy - Medical Appointment Scheduler</h1>
+          <p>Your health Journey beautifully organized</p>
+        </section>
+
+        <section class="stats mb-5">
+
+        
+          <h2 class="h2 text-md-start">Today's Stats</h2>
+         
+
+          <div class="container">
+            <div class="row g-4 justify-content-center align-items-center">
+
+              <div class="col-md-3">
+                <div class="card p-1">
+                  <p><span id="habits-logged">3</span>Habits Done</p>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card p-1">
+                  <p><span id="appointment">3</span>Appointment</p>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card p-1">
+                  <p><span id="weekly-goal">3</span>Weekly Goal</p>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card p-1">
+                  <p><span id="streak-days">3</span>Streak Days</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <section class="quick-actions mb-5">
+
+          <h2 class="h2 text-md-start">Quick Actions</h2>
+
+          <div class="container px-5">
+            <div class="row g-4">
+
+              <div class="col-md-4 qa-cards">
+                <div class="card p-1 d-flex justify-content-evenly" style="min-height: 300px;">
+                  <i class="fa fa-plus" aria-hidden="true"></i>
+                  <h3 class="my-3">Schedule Appointment</h3>
+                  <p>Book your next appointment</p>
+                  <button type="button" class="btn btn-outline-primary">
+                    Primary
+                  </button>
+                </div>
+              </div>
+
+              <div class="col-md-4 qa-cards">
+                <div class="card p-1 d-flex justify-content-evenly" style="min-height: 300px;">
+                  <i class="fa fa-plus" aria-hidden="true"></i>
+                  <h3 class="my-3">Add Daily Habits</h3>
+                  <p>Book your next appointment</p>
+                  <button type="button" class="btn btn-outline-primary">
+                    Primary
+                  </button>
+                </div>
+              </div>
+
+              <div class="col-md-4 qa-cards">
+                <div class="card p-1 d-flex justify-content-evenly" style="min-height: 300px;">
+                  <i class="fa fa-plus" aria-hidden="true"></i>
+                  <h3 class="my-3">View all Appointments</h3>
+                  <p>Book your next appointment</p>
+                  <button type="button" class="btn btn-outline-primary">
+                    Primary
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="health-hub">
+          <h2 class="h2 text-md-start">Health Hub</h2>
+
+          <div class="mycarousel">
+            
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+            <a href="#" target="_blank" class="mycard">
+              <p>card 1</p>
+            </a>
+          </div>
+        </section>
+
+        <sectiion class="appointment">
+
+          <div class="appointment-wrapper d-flex justify-content-between ">
+
+            <h2>Upcoming Appointments</h2>
+
+            <div class="d-flex justify-content-end align-items-center gap-2">
+
+              <div class="filter">
+                <label for="filter"></label>
+                <select id="filter">
+                  <option value="upcoming">Upcoming</option>
+                  <option value="completed">Completed</option>
+                  <option value="cancelled">Cancelled</option>
+                  <option value="date">Sort by Date</option>
+                  <option value="doctor">Sort by Doctor</option>
+                  <option value="type">Sort by Type</option>
+                  <option value="status">Sort by Status</option>
+                </select>
+              </div>
+
+              <div class="appointment-row new-appointment">
+                <a class="btn btn-primary" href="#" role="button"><i class="fa fa-plus-circle fa-lg" aria-hidden="true"></i>New appointment</a>
+              </div>
+            </div> 
+          </div>
+          
+          <div id="appointment-container"></div>
+      
+
+
+        </sectiion>
+
+
+        
+
+        
+
+
+      </section>
+
+      
+
+      </section>
+    </main>
+  </body>
+</html>

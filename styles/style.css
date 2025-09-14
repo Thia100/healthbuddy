@@ -1,0 +1,209 @@
+.intro-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  min-height: 100vh;
+  flex-direction: column;
+  text-align: center;
+  font-size: 2rem;
+  padding: 0 20px;
+}
+
+.intro-screen span {
+  color: green;
+  position: relative;
+  display: inline-block;
+  animation: SlideLeft 2s ease-in-out;
+}
+
+.intro-screen span::after {
+  content: "";
+  display: block;
+  background-color: aqua;
+  width: 100%;
+  height: 2px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  animation: centerSlide 2s ease-in-out;
+}
+
+.slide:first-child {
+  animation: slide1 2s ease-in-out;
+  margin: 20px 0;
+}
+
+.slide:nth-child(2) {
+  animation: slideUp 2.5s ease-in-out;
+  margin: 20px 0;
+}
+
+.slide:nth-child(3) {
+  animation: slideUp 3s ease-in-out;
+  margin: 20px 0;
+}
+
+.get-started-btn {
+  margin: 30px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: slideUp 3s ease-in-out;
+  margin: 20px 0;
+  border-radius: 50px;
+  padding: 15px 40px;
+  background: none;
+  border: 2px solid blue;
+}
+
+.get-started-btn:hover {
+  color: blue;
+  border: 2px solid blue;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(200px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slide1 {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes centerSlide {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes SlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(250px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.main-app {
+  display: none;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+}
+
+section.mycontainer {
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 32px;
+  background: #f9f9f9;
+}
+
+.header {
+  margin-bottom: 80px;
+}
+
+h2.h2 {
+  color: red;
+  margin: 20px auto;
+}
+
+section.stats {
+}
+
+section.quick-actions {
+}
+
+.qa-cards .fa {
+  display: block;
+  margin: 0 auto;
+  font-size: 1.5rem;
+  color: #007bff;
+}
+
+.stats span {
+  display: block;
+  margin: 0 auto;
+}
+
+/* HEALTH HUB */
+div.mycarousel {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: 1rem;
+}
+
+div.mycarousel::-webkit-scrollbar {
+  display: none;
+}
+
+div.mycarousel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.mycard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 auto;
+  width: 250px;
+  height: 300px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  padding: 1rem;
+  color: inherit;
+  scroll-snap-align: start;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mycard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* APPOINTMENTS */
+#appointment-container .appointmentcard{
+  background: pink;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+#appointment-container{
+
+}
+
+.appointmenttextwrapper{
+  background: red;
+}
+
+
